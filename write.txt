@@ -1,0 +1,4 @@
+1. writing model complete
+2. writing controller complete
+3. writing view complete
+4. writing db complete
